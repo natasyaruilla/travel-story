@@ -1,0 +1,38 @@
+.about.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  line-height: 1.6;
+}
+
+.about h1 {
+  text-align: center;
+  color: #3288b6ff;
+  margin-bottom: 1rem;
+}
+
+.about h2 {
+  color: #80b3c4ff;
+  margin-top: 1.5rem;
+}
+
+.about ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.about ul li {
+  margin: 8px 0;
+  padding-left: 1.2rem;
+  position: relative;
+}
+
+.about ul li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  color: #0077b6;
+}
